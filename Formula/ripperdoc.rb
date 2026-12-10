@@ -1,25 +1,25 @@
 class Ripperdoc < Formula
   desc "Terminal client and CLI for ripperdoc: many coding-agent threads, one nervous system"
   homepage "https://www.ripperdoc.dev"
-  version "0.1.0"
+  version "0.1.1"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/szamski/ripperdoc-tui/releases/download/v0.1.0/rip-aarch64-apple-darwin.tar.xz"
-      sha256 "c67a6c22dc3fa9555cd9448a2de1aef30f121f9c74ae0306afc3aca95628b305"
+      url "https://github.com/szamski/ripperdoc-tui/releases/download/v0.1.1/rip-aarch64-apple-darwin.tar.xz"
+      sha256 "ae769cc49c3ef9124e848f36a4eeceec52ccc9d5accffde55546ef33fcb88d16"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/szamski/ripperdoc-tui/releases/download/v0.1.0/rip-x86_64-apple-darwin.tar.xz"
-      sha256 "f8dd7c6046bcfc37c92ff298991791ac64082cd2cf5587201b7c1a56c650283a"
+      url "https://github.com/szamski/ripperdoc-tui/releases/download/v0.1.1/rip-x86_64-apple-darwin.tar.xz"
+      sha256 "844e742d2f45af62313cbba40d51a2d38fb29296ae6989c8a33a8c0910589a2d"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/szamski/ripperdoc-tui/releases/download/v0.1.0/rip-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "984a2bda5ff346aecb16cc45365b3a73f19325c47639fb520d8cbf223ecf446e"
+      url "https://github.com/szamski/ripperdoc-tui/releases/download/v0.1.1/rip-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "3f8395477c95fadcf3a6501acfbf63ebef1415135b0da64d09ab8d3169789d6f"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/szamski/ripperdoc-tui/releases/download/v0.1.0/rip-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "6dac472188a9b4a35842c23ca83f81f90046c50790376dcf0963721b4f220078"
+      url "https://github.com/szamski/ripperdoc-tui/releases/download/v0.1.1/rip-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "9e902515bed18aed3ecd7ccaa5d12b1e2cc4d7819984c42159a51ac6dba8cb12"
     end
   end
   license any_of: ["MIT", "Apache-2.0"]
