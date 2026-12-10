@@ -1,25 +1,25 @@
 class Ripd < Formula
   desc "Daemon of ripperdoc: owns the agent processes and keeps every thread in SQLite"
   homepage "https://www.ripperdoc.dev"
-  version "0.1.0"
+  version "0.1.1"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/szamski/ripperdoc-tui/releases/download/v0.1.0/ripd-aarch64-apple-darwin.tar.xz"
-      sha256 "39340fd671b4b3d7cc2aa3d69ea6f444f97f309a2e17da87270e15a523aa31b3"
+      url "https://github.com/szamski/ripperdoc-tui/releases/download/v0.1.1/ripd-aarch64-apple-darwin.tar.xz"
+      sha256 "97a029f00d6e9d88a4f99af22951551200cb0bf2fe38e47f9e9f8ae55cf325cc"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/szamski/ripperdoc-tui/releases/download/v0.1.0/ripd-x86_64-apple-darwin.tar.xz"
-      sha256 "80f5a29300a21b543aa2db0fecc14282b66721b016aca0ea07ed5e36641a1221"
+      url "https://github.com/szamski/ripperdoc-tui/releases/download/v0.1.1/ripd-x86_64-apple-darwin.tar.xz"
+      sha256 "e1118f6e17d6ab8a5d91f51503f79ac5aed5f5a2137256df1790c60148d21cc0"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/szamski/ripperdoc-tui/releases/download/v0.1.0/ripd-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "ae7e0fc98c178d872f83c7d8a3a1b3babb3b9742dffa8b735c18de5528719359"
+      url "https://github.com/szamski/ripperdoc-tui/releases/download/v0.1.1/ripd-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "7af0b096752464a1993860b65ab89abdc1e704dc822cc3dc7e3c33cd56af027f"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/szamski/ripperdoc-tui/releases/download/v0.1.0/ripd-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "849322fdcfb5fc3eec3ba49671eb9895c01dc291e08fe430a2807f3ce49be22e"
+      url "https://github.com/szamski/ripperdoc-tui/releases/download/v0.1.1/ripd-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "2abd94f31856a55910180449cf73e12f1d19749f739fb070a88577ad9f420900"
     end
   end
   license any_of: ["MIT", "Apache-2.0"]
